@@ -1,0 +1,7 @@
+# Your real SAM files and reports stay on your PC - never pushed to GitHub
+input/*
+!input/.gitkeep
+reports/*
+!reports/.gitkeep
+__pycache__/
+~$*
